@@ -1,0 +1,722 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Galactify · Yiran Ren</title>
+<meta name="description" content="Yiran Ren, product designer in Munich. Selected UX and product design case studies.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23012B55'/%3E%3Ccircle cx='22' cy='10' r='4' fill='%232E5BFF'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400;1,500&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F4F5F8}a{color:inherit;text-decoration:none}::selection{background:#2E5BFF;color:#fff}
+@keyframes rise{from{opacity:0;transform:translateY(36px)}to{opacity:1;transform:none}}@keyframes lineup{from{transform:translateY(105%)}to{transform:none}}@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes marquee{to{transform:translateX(-50%)}}@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(46,91,255,.55)}100%{box-shadow:0 0 0 12px rgba(46,91,255,0)}}@keyframes zoomin{from{transform:scale(1.12)}to{transform:scale(1)}}
+.line{display:block;overflow:hidden;padding-bottom:.06em}.line>span{display:inline-block;animation:lineup 1.1s cubic-bezier(.19,1,.22,1) both}
+.rise{animation:rise 1s cubic-bezier(.19,1,.22,1) both}.fade{animation:fade 1.2s ease both}.d1{animation-delay:.08s}.d2{animation-delay:.18s}.d3{animation-delay:.3s}.d4{animation-delay:.45s}.d5{animation-delay:.6s}.d6{animation-delay:.8s}
+@supports (animation-timeline: view()){.reveal{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 100%}.zoom{animation:zoomin linear both;animation-timeline:view();animation-range:entry 0% cover 60%}}
+.marquee{display:flex;width:max-content;animation:marquee 38s linear infinite}.dot{width:8px;height:8px;border-radius:50%;background:#2E5BFF;animation:pulse 1.8s ease-out infinite;flex:none}
+.logo{display:inline-flex;align-items:baseline}.logo .lc{display:inline-block;overflow:hidden;line-height:1.15;vertical-align:bottom}.logo .lc>span{display:inline-block;text-shadow:0 1.15em 0 #2E5BFF;transition:transform .6s cubic-bezier(.19,1,.22,1);transition-delay:calc(var(--i)*28ms)}.logo:hover .lc>span{transform:translateY(-1.15em)}.logo .sp{width:.25em}.logo .ldot{align-self:center;margin-left:10px;transform:scale(0);opacity:0;transition:transform .45s cubic-bezier(.34,1.8,.5,1) .2s,opacity .2s ease .2s}.logo:hover .ldot{transform:scale(1);opacity:1}
+[data-split-fit] .w{transform-origin:0 50%}.wprog{position:fixed;right:28px;text-align:right;top:50%;z-index:20;width:140px;opacity:0;pointer-events:none;transform:translate(10px,-50%);transition:opacity .45s ease,transform .7s cubic-bezier(.19,1,.22,1)}.wprog.on{opacity:1;pointer-events:auto;transform:translate(0,-50%)}.wp-h{display:block;font-size:14px;color:#4F5B70;margin:0 0 8px;letter-spacing:.01em}.wp-list{position:relative;padding-right:16px}.wp-tr{position:absolute;right:0;top:4px;bottom:4px;width:2px;border-radius:2px;background:rgba(1,43,85,.14);overflow:hidden}.wp-fill{position:absolute;left:0;top:0;width:100%;height:0;border-radius:2px;background:#012B55;transition:height .35s cubic-bezier(.19,1,.22,1)}.wp-it{display:flex;align-items:baseline;justify-content:flex-end;gap:8px;height:29px;color:#7A8496;text-decoration:none;font-size:15.5px;transition:color .3s ease}.wp-it.act{color:#012B55}.wp-it:hover{color:#012B55}.wp-t{position:relative;display:inline-block;overflow:hidden;line-height:1.25;white-space:nowrap}.wp-t>span{display:block;transition:transform .5s cubic-bezier(.19,1,.22,1)}.wp-t>span+span{position:absolute;right:0;top:100%}.wp-it:hover .wp-t>span{transform:translateY(-100%)}.wprog .wp-h,.wprog .wp-it{opacity:0;filter:blur(4px);transform:translateX(6px);transition:opacity .5s ease,filter .5s ease,transform .6s cubic-bezier(.19,1,.22,1),color .3s ease}.wprog.on .wp-h,.wprog.on .wp-it{opacity:1;filter:none;transform:none;transition-delay:calc(var(--k,0)*55ms)}@media (min-width:1100px){#work,main[data-cs]{padding-right:190px!important}}.wprog.cs{width:auto;max-width:180px}.wprog.cs .wp-t>span{white-space:nowrap}@media (min-width:720px) and (max-width:1099px){.wprog{right:14px;width:auto}.wp-h{font-size:12px}.wp-it{font-size:13.5px;height:26px}.wp-list{padding-right:12px}}@media (max-width:719px){.wprog{display:none}.prow{flex-wrap:wrap}.prow>figure{flex:1 1 100%!important}}@media (prefers-reduced-motion:reduce){.wprog,.wprog .wp-h,.wprog .wp-it,.wp-t>span,.wp-fill{transition:none!important}}
+.skr{display:flex;flex-wrap:wrap;justify-content:center;gap:20px 12px;max-width:1040px;margin:0 auto}.sk{display:inline-flex!important;flex-direction:column;align-items:center;gap:10px;width:80px}.skt{width:60px;height:60px;border-radius:16px;background:#fff;display:grid;place-items:center;box-shadow:0 10px 24px -14px rgba(1,43,85,.4);transition:transform .35s cubic-bezier(.34,1.8,.5,1)}.sk:hover .skt{transform:translateY(-4px)}.skm{font-family:"Freight Neo Pro","freight-neo-pro","Alegreya Sans",system-ui,sans-serif;font-weight:700;font-size:19px;color:#012B55;letter-spacing:-.01em}.skl{font-size:12px;line-height:1.25;color:#4F5B70;text-align:center}.fl{display:inline-flex!important;flex-direction:column;align-items:center;gap:6px}.fl img{display:block;width:40px;height:30px;border-radius:4px;box-shadow:0 10px 24px -14px rgba(1,43,85,.45);margin-bottom:6px}.fln{font-family:"Freight Neo Pro","freight-neo-pro","Alegreya Sans",system-ui,sans-serif;font-weight:500;font-size:20px;line-height:1.1;color:#012B55}
+.fbar{display:grid!important;grid-template-columns:1fr auto 1fr;column-gap:28px!important}.fend{display:contents!important}.fbar>a:first-child{justify-self:start}.fend>a{justify-self:end}.fgrp{justify-self:center}.w{display:inline-block}.zz{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-auto-rows:minmax(40px,auto);column-gap:96px;max-width:1160px;margin:0 auto}.zi{display:flex;flex-direction:column;gap:6px;grid-row:var(--r)/span 2;padding-bottom:12px}.zi.l{grid-column:1;align-items:flex-end;text-align:right}.zi.r{grid-column:2;align-items:flex-start}.zn{display:inline-block;transition:transform .5s cubic-bezier(.19,1,.22,1)}.zi.l:hover .zn{transform:translateX(-14px)}.zi.r:hover .zn{transform:translateX(14px)}@media (max-width:719px){.zz{grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-auto-rows:minmax(32px,auto);column-gap:22px;row-gap:0;max-width:300px}.zi{max-width:132px;padding-bottom:16px}.zi.l{justify-self:end}.zi.r{justify-self:start}.zi .zn{font-size:19px!important}.zi>span+span{font-size:13.5px!important}[data-split-root] [data-avatar]{width:150px!important}.avpk{height:146px}.fbar{flex-wrap:nowrap!important;gap:12px!important;font-size:13.5px!important}.fend{display:contents!important}.fgrp{flex-direction:column;gap:2px!important;text-align:center}.endlg>img,.endlg>div{zoom:.6}#contact{margin-top:36px!important}}
+.ul{background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .5s cubic-bezier(.19,1,.22,1)}.ul:hover,.ul.on{background-size:100% 1px}
+.card{background:#fff;padding:20px 20px 28px;border-radius:20px;box-sizing:border-box;box-shadow:0 1px 2px rgba(1,43,85,.05),0 20px 44px -28px rgba(1,43,85,.28);transition:box-shadow .5s cubic-bezier(.19,1,.22,1)}.card:hover{box-shadow:0 1px 2px rgba(1,43,85,.06),0 28px 60px -26px rgba(1,43,85,.38)}.card .media{overflow:hidden;border-radius:12px;position:relative}.card img,.card [data-picture-slot]{transition:transform 1.1s cubic-bezier(.19,1,.22,1)}.card:hover img,.card:hover [data-picture-slot]{transform:scale(1.045)}
+.card .media::after{content:'';position:absolute;inset:0;background:rgba(1,43,85,.38);opacity:0;transition:opacity .45s cubic-bezier(.19,1,.22,1);pointer-events:none}.card:hover .media::after,.card:focus-visible .media::after{opacity:1}.card .chip{position:absolute;left:50%;top:50%;z-index:2;opacity:0;transform:translate(-50%,-40%) scale(.92);transition:opacity .45s cubic-bezier(.19,1,.22,1),transform .55s cubic-bezier(.19,1,.22,1)}.card:hover .chip,.card:focus-visible .chip{opacity:1;transform:translate(-50%,-50%) scale(1)}
+.card .ttl{transition:transform .6s cubic-bezier(.19,1,.22,1)}.card:hover .ttl{transform:translateX(10px)}.arrow{transition:transform .5s cubic-bezier(.19,1,.22,1)}a:hover>.arrow,.card:hover .arrow{transform:translateX(8px) rotate(-45deg)}
+.btn{transition:background .35s,color .35s,transform .35s}.btn:hover{background:#2E5BFF!important;color:#fff!important;transform:translateY(-2px)}
+.row>span:first-child{display:inline-block;transition:transform .5s cubic-bezier(.19,1,.22,1)}.row:hover>span:first-child{transform:translateX(16px)}
+.big:hover .it{font-style:italic;color:#8EA9FF}.it{transition:color .4s}html,body{overflow-anchor:none}.ltk{position:fixed;inset:0;z-index:200;background:#012B55;color:#F4F5F8;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;transform:translateY(100%);transition:transform .75s cubic-bezier(.76,0,.24,1);pointer-events:auto}.ltk.in{transform:translateY(0)}.ltk.out{transform:translateY(-100%)}.ltk.nt,.ltk.nt *{transition:none!important;animation:none!important}.ltk-t{font-size:clamp(40px,7vw,104px);line-height:1;letter-spacing:-.03em;opacity:0;transform:translateY(28px);transition:opacity .5s .3s,transform .7s .3s cubic-bezier(.19,1,.22,1)}.ltk.in .ltk-t{opacity:1;transform:none}.ltk.out .ltk-t{opacity:0;transform:translateY(-28px);transition-delay:0s}.ltk-t em{font-style:italic;color:#8EA9FF}.ltk-b{width:180px;height:2px;background:rgba(244,245,248,.18);overflow:hidden}.ltk-b i{display:block;height:100%;background:#8EA9FF;transform:scaleX(0);transform-origin:left}.ltk.in .ltk-b i{animation:ltkload .85s .35s cubic-bezier(.65,0,.35,1) forwards}.ltk.done .ltk-b i{transform:scaleX(1)}@keyframes ltkload{to{transform:scaleX(1)}}
+input,textarea{font:inherit;font-size:18px;color:#012B55;background:transparent;border:0;border-bottom:1px solid #012B55;padding:12px 0;width:100%;box-sizing:border-box;transition:border-color .3s;border-radius:0}input:focus,textarea:focus{outline:none;border-color:#2E5BFF}
+@keyframes scrolldot{0%{transform:translateY(0);opacity:0}20%{opacity:1}80%{opacity:1}100%{transform:translateY(12px);opacity:0}}@keyframes nudge{0%,100%{transform:translateY(0)}50%{transform:translateY(5px)}}
+.scrollcue{transition:color .2s}[data-hero]>*:not([data-herobg]){position:relative;z-index:1}.scrollcue:hover{color:#2E5BFF}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}@keyframes blink{0%,93%,100%{transform:translateY(-58%)}96%{transform:translateY(0)}}
+.cat{animation:float 6s ease-in-out infinite}.lid{animation:blink 5s ease-in-out infinite}.pupil,.head3d{transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+@media (min-width:720px) and (max-width:1099px){.pstrip{flex-wrap:nowrap!important;gap:20px!important;overflow-x:auto;scroll-snap-type:x proximity;padding:4px 2px 18px;scrollbar-width:thin}.pstrip>.pcard{flex:1 0 320px!important;scroll-snap-align:start}}.cstrip{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x proximity;padding:4px 2px 18px;scrollbar-width:thin}@media (max-width:719px){.cstrip>div{flex-basis:260px!important}}.strip{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x proximity;padding:4px 2px 18px;scrollbar-width:thin}@media (max-width:719px){figure[data-tall]{width:100%;max-width:260px;align-self:center;margin:0 auto!important}}.strip>figure{scroll-snap-align:start;min-width:calc(var(--r) * var(--h) + 24px)}@media (min-width:1100px){.cstrip>div{flex-basis:216px!important}}@media (max-width:719px){.strip>figure{--h:190px!important}}.mlike{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}.mlike>*{min-width:0}@media (max-width:1099px){.mlike{grid-template-columns:repeat(2,minmax(0,1fr))}.mlike>:nth-child(n+3){display:none!important}}@media (max-width:719px){.mlike{grid-template-columns:minmax(0,1fr)}.mlike>:nth-child(n+2){display:none!important}}
+@media (max-width:559px){.arow{flex-wrap:wrap}.arow>span:last-child{white-space:normal}}
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<x-dc>
+<div id="top" style="min-height: 100vh; overflow-x: clip; position: relative; isolation: isolate; background: #F4F5F8; color: #012B55; font-family: 'Freight Neo Pro', 'freight-neo-pro', 'Alegreya Sans', system-ui, sans-serif">    <div data-herobg aria-hidden="true" style="position: fixed; inset: 0; overflow: hidden; pointer-events: none; z-index: -1; --mx: 50%; --my: 40%">      <div style="position: absolute; inset: 0; background-image: radial-gradient(rgba(1,43,85,.55) 1px, transparent 1.6px); background-size: 22px 22px; opacity: .35; -webkit-mask-image: radial-gradient(circle 240px at var(--mx) var(--my), #000 0%, rgba(0,0,0,.35) 45%, transparent 100%); mask-image: radial-gradient(circle 240px at var(--mx) var(--my), #000 0%, rgba(0,0,0,.35) 45%, transparent 100%)"></div>      <canvas data-twk style="position: absolute; inset: 0; width: 100%; height: 100%; -webkit-mask-image: radial-gradient(circle 260px at var(--mx) var(--my), #000 0%, rgba(0,0,0,.5) 50%, transparent 100%); mask-image: radial-gradient(circle 260px at var(--mx) var(--my), #000 0%, rgba(0,0,0,.5) 50%, transparent 100%)"></canvas>      <div data-glow style="position: absolute; left: 0; top: 0; width: 720px; height: 720px; margin: -360px 0 0 -360px; border-radius: 50%; background: radial-gradient(closest-side, rgba(46,91,255,.16), rgba(142,169,255,.08) 55%, rgba(244,245,248,0)); transform: translate3d(50vw, 40%, 0); will-change: transform"></div>    </div>
+  <header class="fade" style="position: relative; z-index: 2; max-width: 1360px; margin: 0 auto; padding: 24px 40px; display: flex; flex-wrap: wrap; gap: 12px 32px; justify-content: space-between; align-items: center">
+    <a href="index.html" class="logo" aria-label="Yiran Ren, home" style="font-family: 'Freight Neo Pro', 'freight-neo-pro', 'Alegreya Sans', system-ui, sans-serif; font-weight: 500; font-size: 28px; letter-spacing: -0.01em; padding: 6px 0"><span class="lc" aria-hidden="true"><span style="--i: 0">Y</span></span><span class="lc" aria-hidden="true"><span style="--i: 1">i</span></span><span class="lc" aria-hidden="true"><span style="--i: 2">r</span></span><span class="lc" aria-hidden="true"><span style="--i: 3">a</span></span><span class="lc" aria-hidden="true"><span style="--i: 4">n</span></span><span class="lc sp"></span><span class="lc" aria-hidden="true"><span style="--i: 6">R</span></span><span class="lc" aria-hidden="true"><span style="--i: 7">e</span></span><span class="lc" aria-hidden="true"><span style="--i: 8">n</span></span><span class="dot ldot" aria-hidden="true"></span></a>
+    <nav style="display: flex; gap: 32px; font-size: 15px; font-weight: 500">
+      <a class="ul on" href="index.html" style="padding: 12px 0">Work</a>
+      <a class="ul" href="about.html" style="padding: 12px 0">About</a>
+      <a class="ul" href="about.html#contact" style="padding: 12px 0">Contact</a>
+    </nav>
+  </header>
+
+  <main data-cs style="max-width: 1360px; margin: 0 auto; padding: 16px 40px 80px">
+    <a href="index.html" class="ul fade" style="display: inline-flex; align-items: center; gap: 10px; font-family: 'Freight Neo Pro', 'freight-neo-pro', 'Alegreya Sans', system-ui, sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; padding: 12px 0"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg>All work</a>
+    <div style="padding: 32px 0 40px; display: flex; flex-direction: column; gap: 24px">
+      <span class="rise d1" style="font-family: 'Freight Neo Pro', 'freight-neo-pro', 'Alegreya Sans', system-ui, sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #4F5B70">Galactify GmbH / Web App Design 2022-2024</span>
+      <h1 style="margin: 0; font-family: 'Freight Neo Pro', 'freight-neo-pro', 'Alegreya Sans', system-ui, sans-serif; font-weight: 500; font-size: clamp(44px, 6.2vw, 96px); line-height: 1.02; letter-spacing: -0.03em; max-width: 1200px">
+        <span class="line"><span class="d1">Galactify: Project Workflows</span></span>
+        <span class="line"><span class="d2">for a <em style="color: #2E5BFF">3D B2B</em> Platform</span></span>
+      </h1>
+    </div>
+    <div style="display: flex; flex-wrap: wrap; gap: 20px 32px; margin-bottom: 44px">
+      <div class="rise d3" style="flex: 1 1 220px; display: flex; flex-direction: column; gap: 8px; border-top: 1px solid #012B55; padding-top: 16px">
+        <span style="font-family: 'Freight Neo Pro', 'freight-neo-pro', 'Alegreya Sans', system-ui, sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #4F5B70">Company</span>
+        <span style="font-size: 17px; line-height: 1.45">Galactify GmbH</span>
+      </div>
+      <div class="rise d4" style="flex: 1 1 220px; display: flex; flex-direction: column; gap: 8px; border-top: 1px solid #012B55; padding-top: 16px">
+        <span style="font-family: 'Freight Neo Pro', 'freight-neo-pro', 'Alegreya Sans', system-ui, sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #4F5B70">Role</span>
+        <span style="font-size: 17px; line-height: 1.45">UX Research &amp; UI Design</span>
+      </div>
+      <div class="rise d5" style="flex: 1 1 220px; display: flex; flex-direction: column; gap: 8px; border-top: 1px solid #012B55; padding-top: 16px">
+        <span style="font-family: 'Freight Neo Pro', 'freight-neo-pro', 'Alegreya Sans', system-ui, sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #4F5B70">Duration</span>
+        <span style="font-size: 17px; line-height: 1.45">Feb. 2022 - Mar.2024</span>
+      </div>
+      <div class="rise d6" style="flex: 1 1 220px; display: flex; flex-direction: column; gap: 8px; border-top: 1px solid #012B55; padding-top: 16px">
+        <span style="font-family: 'Freight Neo Pro', 'freight-neo-pro', 'Alegreya Sans', system-ui, sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #4F5B70">Platform</span>
+        <span style="font-size: 17px; line-height: 1.45">Online App / Web App Design</span>
+      </div>
+    </div>
+    <div class="rise d5" style="overflow: hidden; border-radius: 16px; margin-bottom: 40px"><div class="zoom"><img src="assets/d42b7d8c08279b96a0da05b94e67b293.webp" alt="Galactify 3D project workspace screens on laptop and displays" style="display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover"></div></div>
+    <section class="reveal" data-cap="About" style="display: flex; flex-wrap: wrap; gap: 20px 56px; padding: 44px 0; border-top: 1px solid #012B55">
+      <div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 12px">
+        <span style="font-family: 'Freight Neo Pro', 'freight-neo-pro', 'Alegreya Sans', system-ui, sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #2E5BFF">About</span>
+        <h2 style="margin: 0; font-family: 'Freight Neo Pro', 'freight-neo-pro', 'Alegreya Sans', system-ui, sans-serif; font-weight: 500; font-size: 44px; line-height: 1.05; letter-spacing: -0.02em">Introduction</h2>
+      </div>
+      <div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+        <p style="margin: 0; font-size: 19px; line-height: 1.65; color: #22314D">Galactify is a tech startup based in Munich. They are developing an online project management tool with 3D zooming and nesting features.</p>
+        <p style="margin: 0; font-size: 19px; line-height: 1.65; color: #22314D">At Galactify, my role encompassed the entire UX/UI design process. This included conducting user and product design research, carrying out user interviews, defining personas and user journeys, creating wireframes, developing prototypes in Figma, and executing user tests.</p>
+      </div>
+    </section>
+
+    <section class="reveal" data-cap="Process" style="display: flex; flex-wrap: wrap; gap: 20px 56px; padding: 44px 0; border-top: 1px solid #012B55">
+      <div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 12px">
+        <span style="font-family: 'Freight Neo Pro', 'freight-neo-pro', 'Alegreya Sans', system-ui, sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #2E5BFF">Process</span>
+        <h2 style="margin: 0; font-family: 'Freight Neo Pro', 'freight-neo-pro', 'Alegreya Sans', system-ui, sans-serif; font-weight: 500; font-size: 44px; line-height: 1.05; letter-spacing: -0.02em">Design Process</h2>
+      </div>
+      <div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+        <p style="margin: 0; font-size: 19px; line-height: 1.65; color: #22314D">Due to the rapid pace of work at Galactify, the design process sprint necessitated multiple iterations within the projects. To adapt to this environment, I employed a variety of design methodologies throughout the design process. These included both quantitative and qualitative research, design sprints, the double diamond design thinking approach, user-centered design principles, bio-design, design workshops, and qualitative user testing, among others. This diverse approach ensured a comprehensive and adaptive design strategy to meet the project's evolving requirements.</p>
+      </div>
+    </section>
+
+    <div class="reveal" style="background: #fff; border-radius: 16px; padding: 12px; margin-bottom: 24px; box-shadow: 0 1px 2px rgba(1,43,85,.05), 0 20px 44px -28px rgba(1,43,85,.28)"><img src="assets/144fff910b1cd60d33c460bf64f4238e.webp" width="2400" height="1350" loading="lazy" decoding="async" alt="Design process map: Plan, Explore, Define, Ideate, Implement and Launch, with the research methods used in each step" style="display: block; width: 100%; height: auto; border-radius: 8px"></div>
+
+    <section class="reveal" data-cap="Scope" style="display: flex; flex-wrap: wrap; gap: 20px 56px; padding: 44px 0; border-top: 1px solid #012B55">
+      <div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 12px">
+        <span style="font-family: 'Freight Neo Pro', 'freight-neo-pro', 'Alegreya Sans', system-ui, sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #2E5BFF">Scope</span>
+        <h2 style="margin: 0; font-family: 'Freight Neo Pro', 'freight-neo-pro', 'Alegreya Sans', system-ui, sans-serif; font-weight: 500; font-size: 44px; line-height: 1.05; letter-spacing: -0.02em">Use cases</h2>
+      </div>
+      <div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+        <p style="margin: 0; font-size: 19px; line-height: 1.65; color: #22314D">Galactify offers a range of use cases and products, and my involvement spanned three main categories:</p>
+        <div style="display: flex; gap: 20px; border-top: 1px solid #C5CCD8; padding-top: 16px"><span style="font-family: 'Freight Neo Pro', 'freight-neo-pro', 'Alegreya Sans', system-ui, sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #2E5BFF; min-width: 28px; padding-top: 4px">01</span><div style="display: flex; flex-direction: column; gap: 6px"><span style="font-family: 'Freight Neo Pro', 'freight-neo-pro', 'Alegreya Sans', system-ui, sans-serif; font-weight: 500; font-size: 24px; line-height: 1.2">General Galactify Products</span><span style="font-size: 17px; line-height: 1.65; color: #22314D">This category includes tools for Objective and Key Results (OKR), Diagramming, and Task Management functionalities, providing comprehensive project management solutions.</span></div></div>
+        <div style="display: flex; gap: 20px; border-top: 1px solid #C5CCD8; padding-top: 16px"><span style="font-family: 'Freight Neo Pro', 'freight-neo-pro', 'Alegreya Sans', system-ui, sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #2E5BFF; min-width: 28px; padding-top: 4px">02</span><div style="display: flex; flex-direction: column; gap: 6px"><span style="font-family: 'Freight Neo Pro', 'freight-neo-pro', 'Alegreya Sans', system-ui, sans-serif; font-weight: 500; font-size: 24px; line-height: 1.2">Ideation (Feasibility Check) in Collaboration with Telefonica</span><span style="font-size: 17px; line-height: 1.65; color: #22314D">This initiative focused on facilitating feedback collection from employees and experts. The aim was to enhance decision-making processes by gathering insights and evaluating the feasibility of new ideas and strategies.</span></div></div>
+        <div style="display: flex; gap: 20px; border-top: 1px solid #C5CCD8; padding-top: 16px"><span style="font-family: 'Freight Neo Pro', 'freight-neo-pro', 'Alegreya Sans', system-ui, sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #2E5BFF; min-width: 28px; padding-top: 4px">03</span><div style="display: flex; flex-direction: column; gap: 6px"><span style="font-family: 'Freight Neo Pro', 'freight-neo-pro', 'Alegreya Sans', system-ui, sans-serif; font-weight: 500; font-size: 24px; line-height: 1.2">Proof of Concept (POC) Project with Deutsche Bahn</span><span style="font-size: 17px; line-height: 1.65; color: #22314D">This project, centered on 'Collective Intelligence', aimed at improving communication between central and field workers. The goal was to streamline information flow and collaboration across different levels of the organization, enhancing overall efficiency and teamwork.</span></div></div>
+
+      </div>
+    </section>
+
+    <section class="reveal" data-cap="Research" style="display: flex; flex-wrap: wrap; gap: 20px 56px; padding: 44px 0; border-top: 1px solid #012B55">
+      <div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 12px">
+        <span style="font-family: 'Freight Neo Pro', 'freight-neo-pro', 'Alegreya Sans', system-ui, sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #2E5BFF">Research</span>
+        <h2 style="margin: 0; font-family: 'Freight Neo Pro', 'freight-neo-pro', 'Alegreya Sans', system-ui, sans-serif; font-weight: 500; font-size: 44px; line-height: 1.05; letter-spacing: -0.02em">User Research</h2>
+      </div>
+      <div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+        <p style="margin: 0; font-size: 19px; line-height: 1.65; color: #22314D">To ensure our product resonates with the right user groups, I, conducted an in-depth development of diverse personas, drawing from data analytics and user interviews. These personas were methodically ranked from the most critical to the least, facilitating a thorough examination of user behaviors, essential objectives, motivations, and obstacles within relevant contexts. This strategic process allowed me to craft customized engagement approaches, not only aligning our product with user needs but also significantly boosting user engagement and commitment.</p>
+      </div>
+    </section>
+
+    <section class="reveal" data-cap="Research" style="display: flex; flex-wrap: wrap; gap: 20px 56px; padding: 44px 0; border-top: 1px solid #012B55">
+      <div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 12px">
+        <span style="font-family: 'Freight Neo Pro', 'freight-neo-pro', 'Alegreya Sans', system-ui, sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #2E5BFF">Research</span>
+        <h2 style="margin: 0; font-family: 'Freight Neo Pro', 'freight-neo-pro', 'Alegreya Sans', system-ui, sans-serif; font-weight: 500; font-size: 44px; line-height: 1.05; letter-spacing: -0.02em">User Journey</h2>
+      </div>
+      <div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+        <p style="margin: 0; font-size: 19px; line-height: 1.65; color: #22314D">Building on the personas developed, we crafted detailed user and customer journey maps for our products, enabling us to gain insights into how individuals interact with and respond to each phase of usage. These meticulous mappings helped us identify specific issues at various touchpoints and subsequently formulate targeted solutions.</p>
+      </div>
+    </section>
+
+    <section class="reveal" data-cap="Research" style="display: flex; flex-wrap: wrap; gap: 20px 56px; padding: 44px 0; border-top: 1px solid #012B55">
+      <div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 12px">
+        <span style="font-family: 'Freight Neo Pro', 'freight-neo-pro', 'Alegreya Sans', system-ui, sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #2E5BFF">Research</span>
+        <h2 style="margin: 0; font-family: 'Freight Neo Pro', 'freight-neo-pro', 'Alegreya Sans', system-ui, sans-serif; font-weight: 500; font-size: 44px; line-height: 1.05; letter-spacing: -0.02em">Insights</h2>
+      </div>
+      <div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+        <p style="margin: 0; font-size: 19px; line-height: 1.65; color: #22314D">Beyond identifying user and customer interactions, the journey maps allowed us to pinpoint critical pain points and opportunities for enhancement. By leveraging the insights, we were able to refine our business strategy and delve deeper into optimizing the user experience of our tool, ensuring a more intuitive, engaging, and effective product for our users.</p>
+      </div>
+    </section>
+
+    <div style="display: flex; flex-wrap: wrap; gap: 24px; margin-bottom: 24px">
+      <figure class="reveal" style="margin: 0; flex: 1 1 100%; min-width: 0; display: flex; flex-direction: column; background: #fff; border-radius: 16px; padding: 12px; box-sizing: border-box; box-shadow: 0 1px 2px rgba(1,43,85,.05), 0 20px 44px -28px rgba(1,43,85,.28)"><div style="overflow: hidden; border-radius: 8px"><img src="assets/5d9ff94ed4fe17f70f0844c1709a1586.webp" width="1920" height="1069" loading="lazy" decoding="async" alt="Miro board with four persona canvases, user brainstorming clusters and a save-status user flow" style="display: block; width: 100%; height: auto"></div><span style="font-family: 'Freight Neo Pro', 'freight-neo-pro', 'Alegreya Sans', system-ui, sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; font-size: 12px; color: #4F5B70; padding: 12px 4px 2px">Creating personas and user journey map in Miro</span></figure>
+      <figure class="reveal" style="margin: 0; flex: 1.4793 1 24px; min-width: 0; display: flex; flex-direction: column; background: #fff; border-radius: 16px; padding: 12px; box-sizing: border-box; box-shadow: 0 1px 2px rgba(1,43,85,.05), 0 20px 44px -28px rgba(1,43,85,.28)"><div style="overflow: hidden; border-radius: 8px"><img src="assets/f2b52f95d8bd3f302699ff679bb5332e.webp" width="1920" height="1298" loading="lazy" decoding="async" alt="User journey maps in Miro: steps, stakeholders, and where Galactify fits in the strategy and goals journey" style="display: block; width: 100%; height: auto"></div><span style="font-family: 'Freight Neo Pro', 'freight-neo-pro', 'Alegreya Sans', system-ui, sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; font-size: 12px; color: #4F5B70; padding: 12px 4px 2px">Part of user journey maps in Miro</span></figure>
+      <figure class="reveal" style="margin: 0; flex: 1.5815 1 24px; min-width: 0; display: flex; flex-direction: column; background: #fff; border-radius: 16px; padding: 12px; box-sizing: border-box; box-shadow: 0 1px 2px rgba(1,43,85,.05), 0 20px 44px -28px rgba(1,43,85,.28)"><div style="overflow: hidden; border-radius: 8px"><img src="assets/aba8711f6bb86879e04826c230b8de01.webp" width="1920" height="1214" loading="lazy" decoding="async" alt="Customer journey map in Miro across awareness, consideration, purchase, retention and advocacy" style="display: block; width: 100%; height: auto"></div><span style="font-family: 'Freight Neo Pro', 'freight-neo-pro', 'Alegreya Sans', system-ui, sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; font-size: 12px; color: #4F5B70; padding: 12px 4px 2px">Part of customer journey maps in Miro</span></figure>
+    </div>
+
+    <section class="reveal" data-cap="Research" style="display: flex; flex-wrap: wrap; gap: 20px 56px; padding: 44px 0; border-top: 1px solid #012B55">
+      <div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 12px">
+        <span style="font-family: 'Freight Neo Pro', 'freight-neo-pro', 'Alegreya Sans', system-ui, sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #2E5BFF">Research</span>
+        <h2 style="margin: 0; font-family: 'Freight Neo Pro', 'freight-neo-pro', 'Alegreya Sans', system-ui, sans-serif; font-weight: 500; font-size: 44px; line-height: 1.05; letter-spacing: -0.02em">Marketing Research</h2>
+      </div>
+      <div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+        <p style="margin: 0; font-size: 19px; line-height: 1.65; color: #22314D">At Galactify, as part of every design process, I conduct marketing and design research, as well as analyze competitor products before the ideation phase. This involves identifying key insights and potential solutions that align with our users' needs. Following this research, I engage in brainstorming sessions, leveraging the gathered data and information to formulate creative solutions.</p>
+      </div>
+    </section>
+
+    <div style="display: flex; flex-wrap: wrap; gap: 24px; margin-bottom: 24px">
+      <figure class="reveal" style="margin: 0; flex: 1 1 100%; min-width: 0; display: flex; flex-direction: column; background: #fff; border-radius: 16px; padding: 12px; box-sizing: border-box; box-shadow: 0 1px 2px rgba(1,43,85,.05), 0 20px 44px -28px rgba(1,43,85,.28)"><div style="overflow: hidden; border-radius: 8px"><img src="assets/1dd7b5e4b2e00a0512a00db560cad893.webp" width="1920" height="998" loading="lazy" decoding="async" alt="Marketing research mood boards in Miro: hologram references, industry examples, scenarios, devices, users, sketches and visual ideas" style="display: block; width: 100%; height: auto"></div><span style="font-family: 'Freight Neo Pro', 'freight-neo-pro', 'Alegreya Sans', system-ui, sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; font-size: 12px; color: #4F5B70; padding: 12px 4px 2px">Examples of marketing research mood boards at Galactify</span></figure>
+    </div>
+
+    <section class="reveal" data-cap="Design" style="display: flex; flex-wrap: wrap; gap: 20px 56px; padding: 44px 0; border-top: 1px solid #012B55">
+      <div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 12px">
+        <span style="font-family: 'Freight Neo Pro', 'freight-neo-pro', 'Alegreya Sans', system-ui, sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #2E5BFF">Design</span>
+        <h2 style="margin: 0; font-family: 'Freight Neo Pro', 'freight-neo-pro', 'Alegreya Sans', system-ui, sans-serif; font-weight: 500; font-size: 44px; line-height: 1.05; letter-spacing: -0.02em">Ideation</h2>
+      </div>
+      <div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+        <p style="margin: 0; font-size: 19px; line-height: 1.65; color: #22314D">In the ideation phase, we typically host internal workshops informed by our research findings and user journey analyses. During these sessions, I create initial sketches of wireframes, graphics, or 3D model concepts. These are then refined through further workshops and discussions, allowing us to iterate on our ideas. This collaborative and iterative approach ultimately guides us to our final decision.</p>
+      </div>
+    </section>
+
+    <section class="reveal" data-cap="Design" style="display: flex; flex-wrap: wrap; gap: 20px 56px; padding: 44px 0; border-top: 1px solid #012B55">
+      <div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 12px">
+        <span style="font-family: 'Freight Neo Pro', 'freight-neo-pro', 'Alegreya Sans', system-ui, sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #2E5BFF">Design</span>
+        <h2 style="margin: 0; font-family: 'Freight Neo Pro', 'freight-neo-pro', 'Alegreya Sans', system-ui, sans-serif; font-weight: 500; font-size: 44px; line-height: 1.05; letter-spacing: -0.02em">Product</h2>
+      </div>
+      <div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+        <p style="margin: 0; font-size: 19px; line-height: 1.65; color: #22314D">At Galactify, I developed both low-fidelity and high-fidelity prototypes using Figma, incorporating them into our design system. My work involved a comprehensive redesign of the user interface, enhancing the UX/UI for new features such as the workspace selection, onboarding process, template and block integration, menu bar functionalities, editing and selection tools, and autosave capabilities. Additionally, I tailored the design to support specific use cases like OKRs (Objectives and Key Results), task management, and ideation sessions.</p>
+      </div>
+    </section>
+
+    <div style="display: flex; flex-wrap: wrap; gap: 24px; margin-bottom: 24px">
+      <figure class="reveal" style="margin: 0; flex: 1.768 1 24px; min-width: 0; display: flex; flex-direction: column; background: #fff; border-radius: 16px; padding: 12px; box-sizing: border-box; box-shadow: 0 1px 2px rgba(1,43,85,.05), 0 20px 44px -28px rgba(1,43,85,.28)"><div style="overflow: hidden; border-radius: 8px"><img src="assets/9bd145e9a1830f8292b9064e73328209.webp" width="1920" height="1086" loading="lazy" decoding="async" alt="Old Galactify design: dark canvas with colored blocks connected by lines" style="display: block; width: 100%; height: auto"></div><span style="font-family: 'Freight Neo Pro', 'freight-neo-pro', 'Alegreya Sans', system-ui, sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; font-size: 12px; color: #4F5B70; padding: 12px 4px 2px">Old design version</span></figure>
+      <figure class="reveal" style="margin: 0; flex: 2.206 1 24px; min-width: 0; display: flex; flex-direction: column; background: #fff; border-radius: 16px; padding: 12px; box-sizing: border-box; box-shadow: 0 1px 2px rgba(1,43,85,.05), 0 20px 44px -28px rgba(1,43,85,.28)"><div style="overflow: hidden; border-radius: 8px"><img src="assets/eb14922ca58fc289d2ae16eb14ae05fb.webp" width="2400" height="1088" loading="lazy" decoding="async" alt="Current Galactify design: light project card with responsible, progress, goals and tasks" style="display: block; width: 100%; height: auto"></div><span style="font-family: 'Freight Neo Pro', 'freight-neo-pro', 'Alegreya Sans', system-ui, sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; font-size: 12px; color: #4F5B70; padding: 12px 4px 2px">Current online design version</span></figure>
+    </div>
+
+    <div style="display: flex; flex-wrap: wrap; gap: 24px; margin-bottom: 24px">
+      <figure class="reveal" style="margin: 0; flex: 1 1 100%; min-width: 0; display: flex; flex-direction: column; background: #fff; border-radius: 16px; padding: 12px; box-sizing: border-box; box-shadow: 0 1px 2px rgba(1,43,85,.05), 0 20px 44px -28px rgba(1,43,85,.28)"><div style="overflow: hidden; border-radius: 8px"><img src="assets/4c2446550a37f1388f039b202d231e4d.webp" width="2400" height="1219" loading="lazy" decoding="async" alt="Galactify Hololand example: team members, process diagram, mission card with goals and tasks on a dark canvas" style="display: block; width: 100%; height: auto"></div><span style="font-family: 'Freight Neo Pro', 'freight-neo-pro', 'Alegreya Sans', system-ui, sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; font-size: 12px; color: #4F5B70; padding: 12px 4px 2px">Galactify Hololand example: app.galactify.com/public/hololand</span></figure>
+    </div>
+
+    <div class="reveal" style="margin: 0 0 32px"><a href="https://app.galactify.com/public/hololand" target="_blank" rel="noopener" class="btn" style="display: inline-flex; gap: 10px; align-items: center; background: #012B55; color: #F4F5F8; padding: 16px 26px; border-radius: 999px; font-size: 16px; font-weight: 500">Visit online example <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" style="flex: none"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></div>
+
+    <section class="reveal" data-cap="Validation" style="display: flex; flex-wrap: wrap; gap: 20px 56px; padding: 44px 0; border-top: 1px solid #012B55">
+      <div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 12px">
+        <span style="font-family: 'Freight Neo Pro', 'freight-neo-pro', 'Alegreya Sans', system-ui, sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #2E5BFF">Validation</span>
+        <h2 style="margin: 0; font-family: 'Freight Neo Pro', 'freight-neo-pro', 'Alegreya Sans', system-ui, sans-serif; font-weight: 500; font-size: 44px; line-height: 1.05; letter-spacing: -0.02em">User Tests</h2>
+      </div>
+      <div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+        <p style="margin: 0; font-size: 19px; line-height: 1.65; color: #22314D">During the design process, we typically conduct qualitative user tests after a new feature is launched online. This approach allows users to engage with the feature in a more realistic setting, providing us with more precise feedback on their experience with the tool.</p>
+        <p style="margin: 0; font-size: 19px; line-height: 1.65; color: #22314D">For each feature or use case, I tailor the test content to align with the respective user journeys. Additionally, I record these sessions to capture detailed observations and insights. The analysis of test results involves mapping out click paths, observing user behavior, noting direct user quotes, and measuring task completion rates at each step.</p>
+        <p style="margin: 0; font-size: 19px; line-height: 1.65; color: #22314D">Following this analysis, I compile and summarize the findings, ranking them by significance and feasibility. This prioritized list forms the basis for internal discussions and workshops, guiding subsequent rounds of design refinement and iteration.</p>
+      </div>
+    </section>
+
+    <div style="display: flex; flex-wrap: wrap; gap: 24px; margin-bottom: 24px">
+      <figure class="reveal" style="margin: 0; flex: 0.612 1 24px; min-width: 0; display: flex; flex-direction: column; background: #fff; border-radius: 16px; padding: 12px; box-sizing: border-box; box-shadow: 0 1px 2px rgba(1,43,85,.05), 0 20px 44px -28px rgba(1,43,85,.28)"><div style="overflow: hidden; border-radius: 8px"><img src="assets/3411f9df03b5cf15773f8ce13da87088.webp" width="752" height="1228" loading="lazy" decoding="async" alt="User test session: participants at a desk watching the Galactify app on screen" style="display: block; width: 100%; height: auto"></div><span style="font-family: 'Freight Neo Pro', 'freight-neo-pro', 'Alegreya Sans', system-ui, sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; font-size: 12px; color: #4F5B70; padding: 12px 4px 2px">User test. Photo made by Gregor Hohmann</span></figure>
+      <figure class="reveal" style="margin: 0; flex: 1.431 1 24px; min-width: 0; display: flex; flex-direction: column; background: #fff; border-radius: 16px; padding: 12px; box-sizing: border-box; box-shadow: 0 1px 2px rgba(1,43,85,.05), 0 20px 44px -28px rgba(1,43,85,.28)"><div style="overflow: hidden; border-radius: 8px"><img src="assets/46f8b72bef3efb60ded53671057a6252.webp" width="1920" height="1342" loading="lazy" decoding="async" alt="Spreadsheet of user test findings per participant, grouped by feature and rated positive, negative or neutral" style="display: block; width: 100%; height: auto"></div><span style="font-family: 'Freight Neo Pro', 'freight-neo-pro', 'Alegreya Sans', system-ui, sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; font-size: 12px; color: #4F5B70; padding: 12px 4px 2px">Example of tests list</span></figure>
+    </div>
+
+    <section class="reveal" data-cap="Key Takeaways" style="display: flex; flex-wrap: wrap; gap: 20px 56px; padding: 44px 0; border-top: 1px solid #012B55">
+      <div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 12px">
+        
+        <h2 style="margin: 0; font-family: 'Freight Neo Pro', 'freight-neo-pro', 'Alegreya Sans', system-ui, sans-serif; font-weight: 500; font-size: 44px; line-height: 1.05; letter-spacing: -0.02em">Key Takeaways</h2>
+      </div>
+      <div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+        <p style="margin: 0; font-size: 19px; line-height: 1.65; color: #22314D">At Galactify, I took full ownership of design and user research. One of the key challenges was finding the right users for testing and gathering meaningful feedback, as the company had a relatively small customer base.</p>
+        <p style="margin: 0; font-size: 19px; line-height: 1.65; color: #22314D">Through this experience, I learned how to develop a product in a fast-paced environment and design an app within a 3D interface—while still striving to minimize complexity for users and ensure usability in real-world scenarios. At the same time, I worked to align the design with the company’s overarching vision: bold, holographic, and futuristic.</p>
+      </div>
+    </section>
+
+    <div style="display: flex; flex-wrap: wrap; gap: 24px; margin-bottom: 24px">
+      <figure class="reveal" style="margin: 0; flex: 1 1 100%; min-width: 0; display: flex; flex-direction: column; background: #fff; border-radius: 16px; padding: 12px; box-sizing: border-box; box-shadow: 0 1px 2px rgba(1,43,85,.05), 0 20px 44px -28px rgba(1,43,85,.28)"><div style="overflow: hidden; border-radius: 8px"><img src="assets/27e396bc0059de8555c89c7afde7f042.webp" width="1440" height="688" loading="lazy" decoding="async" alt="Galactify website pages and YouTube channel shown on three desktop monitors" style="display: block; width: 100%; height: auto"></div><span style="font-family: 'Freight Neo Pro', 'freight-neo-pro', 'Alegreya Sans', system-ui, sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; font-size: 12px; color: #4F5B70; padding: 12px 4px 2px">Galactify Website and social media</span></figure>
+    </div>
+
+    <div style="display: flex; flex-wrap: wrap; gap: 24px; margin-bottom: 24px">
+      <figure class="reveal" style="margin: 0; flex: 1 1 100%; min-width: 0; display: flex; flex-direction: column; background: #fff; border-radius: 16px; padding: 12px; box-sizing: border-box; box-shadow: 0 1px 2px rgba(1,43,85,.05), 0 20px 44px -28px rgba(1,43,85,.28)"><div style="overflow: hidden; border-radius: 8px"><img src="assets/a767bed9b237416432fda55c41dc6df0.webp" width="2400" height="1600" loading="lazy" decoding="async" alt="Galactify vision graphic: holographic dashboards with goals, objectives and charts floating in 3D space" style="display: block; width: 100%; height: auto"></div><span style="font-family: 'Freight Neo Pro', 'freight-neo-pro', 'Alegreya Sans', system-ui, sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; font-size: 12px; color: #4F5B70; padding: 12px 4px 2px">Galactify vision graphic</span></figure>
+    </div>
+
+    <div class="reveal" style="margin: 0 0 32px"><a href="https://www.galactify.com/" target="_blank" rel="noopener" class="btn" style="display: inline-flex; gap: 10px; align-items: center; background: #012B55; color: #F4F5F8; padding: 16px 26px; border-radius: 999px; font-size: 16px; font-weight: 500">Visit website <svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" style="flex: none"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></div>
+
+    <section class="reveal endlg" style="padding: 96px 0; border-top: 1px solid #012B55; display: flex; justify-content: center">
+      <img src="assets/6cf8ea1922596662c95e08db9a052684.png" width="720" height="201" alt="Galactify" loading="lazy" style="display: block; width: 180px; height: auto">
+    </section>
+    <section style="padding: 44px 0 0; border-top: 1px solid #012B55; display: flex; flex-direction: column; gap: 28px">
+      <h2 class="reveal" style="margin: 0; font-family: 'Freight Neo Pro', 'freight-neo-pro', 'Alegreya Sans', system-ui, sans-serif; font-weight: 500; font-size: 44px; line-height: 1.05; letter-spacing: -0.02em">You may also <em style="color: #2E5BFF">like</em></h2>
+      <div class="mlike">
+      <a class="card reveal" href="tado.html" style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+        <div class="media"><img src="assets/9fa8376e736cafff4e853d065a355969.png" alt="tado° heating app screens" loading="lazy" style="display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover"></div>
+        <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; border-top: 1px solid #012B55; padding-top: 14px">
+          <span class="ttl" style="font-family: 'Freight Neo Pro', 'freight-neo-pro', 'Alegreya Sans', system-ui, sans-serif; font-weight: 500; font-size: 32px; line-height: 1">tado°</span>
+          <span style="font-family: 'Freight Neo Pro', 'freight-neo-pro', 'Alegreya Sans', system-ui, sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #4F5B70">2025</span>
+        </div>
+      </a>
+      <a class="card reveal" href="appzumarzt.html" style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+        <div class="media"><img src="assets/0c68f2fdcfd3b934a45e32fa6433894f.webp" alt="AppzumArzt app screens on five phones: doctor search, appointments, profiles, age check and welcome screen" loading="lazy" style="display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover"></div>
+        <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; border-top: 1px solid #012B55; padding-top: 14px">
+          <span class="ttl" style="font-family: 'Freight Neo Pro', 'freight-neo-pro', 'Alegreya Sans', system-ui, sans-serif; font-weight: 500; font-size: 32px; line-height: 1">AppzumArzt</span>
+          <span style="font-family: 'Freight Neo Pro', 'freight-neo-pro', 'Alegreya Sans', system-ui, sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #4F5B70">2020</span>
+        </div>
+      </a>
+      <a class="card reveal" href="vizcare.html" style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+        <div class="media"><img src="assets/5b07f047f5b7fd0d2de9ea232a9dc3a4.webp" alt="VizCare flyer: Re-think patient care in MS" loading="lazy" style="display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover"></div>
+        <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; border-top: 1px solid #012B55; padding-top: 14px">
+          <span class="ttl" style="font-family: 'Freight Neo Pro', 'freight-neo-pro', 'Alegreya Sans', system-ui, sans-serif; font-weight: 500; font-size: 32px; line-height: 1">VizCare</span>
+          <span style="font-family: 'Freight Neo Pro', 'freight-neo-pro', 'Alegreya Sans', system-ui, sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #4F5B70">2020</span>
+        </div>
+      </a>
+      </div>
+    </section>
+  </main>
+
+  <footer style="background: #012B55; color: #F4F5F8">
+    <div style="max-width: 1360px; margin: 0 auto; padding: 112px 40px 40px; display: flex; flex-direction: column; gap: 80px">
+      <div class="reveal" style="display: flex; flex-direction: column; gap: 24px">
+        <span style="font-family: 'Freight Neo Pro', 'freight-neo-pro', 'Alegreya Sans', system-ui, sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #9AA8C4">Got a complex product to untangle?</span>
+        <a class="big" href="about.html#contact" style="font-family: 'Freight Neo Pro', 'freight-neo-pro', 'Alegreya Sans', system-ui, sans-serif; font-weight: 500; font-size: clamp(56px, 9vw, 144px); line-height: 1; letter-spacing: -0.03em; display: flex; align-items: center; gap: 0.2em; flex-wrap: wrap">Let's <span class="it">talk</span><svg class="arrow" width="88" height="88" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" style="flex: none"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+      </div>
+      <div class="fbar" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 20px; border-top: 1px solid #23395E; padding-top: 28px; font-size: 15px; color: #C5CEE0">
+        <a class="ul" href="https://www.linkedin.com/in/yiranren-0418/">LinkedIn ↗</a>
+        <span class="fend" style="display: flex; align-items: center; gap: 28px"><span class="fgrp" style="display: flex; gap: 28px"><span>© 2026 Yiran Ren</span><span>Powered by Claude</span></span><a class="ul" href="#top">Back to top ↑</a></span>
+      </div>
+    </div>
+  </footer>
+</div>
+</x-dc>
+<script>
+class DCLogic { constructor() { this.state = {}; this.props = {}; } setState(o) { Object.assign(this.state, typeof o === 'function' ? o(this.state) : o); } }
+
+class Component extends DCLogic {
+componentDidMount() {
+  var self = this, n = 0;
+  var initBg = function () {
+  var bg = document.querySelector('[data-herobg]');
+  if (bg) {
+    var glow = bg.querySelector('[data-glow]');
+    var rm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var tc = window.matchMedia && (window.matchMedia('(hover: none)').matches || window.matchMedia('(pointer: coarse)').matches);
+    var cur = null, tgt = null, braf = 0, blast = 0, lastMv = -1e9, act = 0, pressing = false;
+    if (!rm) bg.style.opacity = '0';
+    var setPos = function (x, y) { bg.style.setProperty('--mx', x.toFixed(1) + 'px'); bg.style.setProperty('--my', y.toFixed(1) + 'px'); glow.style.transform = 'translate3d(' + x.toFixed(1) + 'px,' + y.toFixed(1) + 'px,0)'; };
+    var home = function () { var r = bg.getBoundingClientRect(); return { x: r.width / 2, y: r.height * 0.42 }; };
+    cur = home(); tgt = home(); setPos(cur.x, cur.y);
+    var cv = bg.querySelector('[data-twk]'), cx = cv && cv.getContext ? cv.getContext('2d') : null, cw = 0, ch = 0, dpr = 1;
+    var sizeCv = function () { if (!cx) return; dpr = Math.min(2, window.devicePixelRatio || 1); cw = bg.clientWidth; ch = bg.clientHeight; cv.width = Math.round(cw * dpr); cv.height = Math.round(ch * dpr); cx.setTransform(dpr, 0, 0, dpr, 0, 0); };
+    var hsh = function (i, j) { var h = Math.sin(i * 127.1 + j * 311.7) * 43758.5453; return h - Math.floor(h); };
+    var twinkle = function (now) {
+      if (!cx) return;
+      cx.clearRect(0, 0, cw, ch);
+      var t = now / 1000, R = 270, G = 22;
+      var i0 = Math.max(0, Math.floor((cur.x - R) / G)), i1 = Math.ceil((cur.x + R) / G), j0 = Math.max(0, Math.floor((cur.y - R) / G)), j1 = Math.ceil((cur.y + R) / G);
+      for (var i = i0; i <= i1; i++) for (var j = j0; j <= j1; j++) {
+        var h = hsh(i, j); if (h > 0.42) continue;
+        var x = i * G + 11, y = j * G + 11, dx = x - cur.x, dy = y - cur.y, d = Math.sqrt(dx * dx + dy * dy); if (d > R) continue;
+        var w = Math.sin(t * (0.6 + h * 1.6) + h * 40); w = w > 0 ? Math.pow(w, 6) : 0; if (w < 0.03) continue;
+        var f = 1 - d / R;
+        cx.globalAlpha = Math.min(1, w * (0.35 + 0.65 * f));
+        cx.fillStyle = 'rgba(142,169,255,.35)'; cx.beginPath(); cx.arc(x, y, 2.4 + 2.2 * w, 0, 6.2832); cx.fill();
+        cx.fillStyle = '#2E5BFF'; cx.beginPath(); cx.arc(x, y, 1 + 0.9 * w, 0, 6.2832); cx.fill();
+      }
+      cx.globalAlpha = 1;
+    };
+    sizeCv(); window.addEventListener('resize', sizeCv);
+    if (!rm) {
+      var bstep = function (now) {
+        braf = 0;
+        var r = bg.getBoundingClientRect();
+        if (r.bottom < 0) return;
+        if (act > 0.01) twinkle(now);
+        var dt = Math.min(64, now - (blast || now)); blast = now;
+        var k = 1 - Math.pow(1 - 0.09, dt / 16.7);
+        cur.x += (tgt.x - cur.x) * k; cur.y += (tgt.y - cur.y) * k;
+        setPos(cur.x, cur.y);
+        {
+          var want = (pressing || now - lastMv < 180) ? 1 : 0;
+          var ka = want > act ? 1 - Math.pow(1 - 0.12, dt / 16.7) : 1 - Math.pow(1 - 0.022, dt / 16.7);
+          act += (want - act) * ka; if (act < 0.004 && !want) act = 0;
+          bg.style.opacity = act.toFixed(3);
+          if (!act && !want) { blast = 0; if (cx) cx.clearRect(0, 0, cw, ch); return; }
+        }
+        braf = requestAnimationFrame(bstep);
+      };
+      var kick = function () { if (!braf) braf = requestAnimationFrame(bstep); };
+      var bmove = function (e) { var r = bg.getBoundingClientRect(); tgt = { x: e.clientX - r.left, y: e.clientY - r.top }; lastMv = performance.now(); kick(); };
+      var bleave = function (e) { if (!e.relatedTarget) { tgt = home(); kick(); } };
+      var tpos = function (e) { var r = bg.getBoundingClientRect(); return { x: e.clientX - r.left, y: e.clientY - r.top }; };
+      var tdown = function (e) { if (e.pointerType === 'mouse') return; pressing = true; tgt = tpos(e); if (act < 0.05) cur = { x: tgt.x, y: tgt.y }; lastMv = performance.now(); kick(); };
+      var tmove = function (e) { if (e.pointerType === 'mouse' || !pressing) return; tgt = tpos(e); lastMv = performance.now(); kick(); };
+      var tmv = function (e) { var t = e.touches && e.touches[0]; if (!t) return; var r = bg.getBoundingClientRect(); tgt = { x: t.clientX - r.left, y: t.clientY - r.top }; lastMv = performance.now(); kick(); };
+      var tup = function (e) { if (e.pointerType === 'mouse') return; pressing = false; lastMv = performance.now(); kick(); };
+      if (!tc) { window.addEventListener('mousemove', bmove, { passive: true }); document.addEventListener('mouseout', bleave); window.addEventListener('scroll', kick, { passive: true }); }
+      window.addEventListener('pointerdown', tdown, { passive: true }); window.addEventListener('pointermove', tmove, { passive: true }); window.addEventListener('pointerup', tup, { passive: true }); window.addEventListener('pointercancel', tup, { passive: true }); window.addEventListener('touchmove', tmv, { passive: true });
+      kick();
+      self._bgStop = function () { window.removeEventListener('resize', sizeCv); if (braf) cancelAnimationFrame(braf); window.removeEventListener('mousemove', bmove); document.removeEventListener('mouseout', bleave); window.removeEventListener('scroll', kick); window.removeEventListener('pointerdown', tdown); window.removeEventListener('pointermove', tmove); window.removeEventListener('pointerup', tup); window.removeEventListener('pointercancel', tup); window.removeEventListener('touchmove', tmv); };
+    }
+  }
+  };
+  var go = function () { var el = document.querySelector('[data-avatar]'), bgEl = document.querySelector('[data-herobg]'); if (el || bgEl) { if (el) self._avStop = self.initAvatar(el); if (bgEl) initBg(); if (self._fit) self._fit(); } else if (n++ < 30) self._avT = setTimeout(go, 100); };
+  go();
+  var initSplit = function () {
+    var root = document.querySelector('[data-split-root]'); if (!root) return;
+    var stick = root.querySelector('[data-stick]'), av = root.querySelector('[data-avatar]'), sp = root.querySelector('[data-stick-sp]'), he = root.querySelector('[data-hero-end]');
+    if (!stick || !av) return;
+    var mq = function (q) { return window.matchMedia && window.matchMedia(q).matches; };
+    var lines = [], units = [], raf = 0, on = false, alive = true, mob = false, zzs = root.querySelectorAll('.zz');
+    stick.style.transition = 'opacity .35s ease';
+    var clear = function () { for (var i = 0; i < units.length; i++) units[i].el.style.transform = ''; for (var j = 0; j < lines.length; j++) { lines[j].xl = 0; lines[j].xr = 0; lines[j].fc = 0; } };
+    var measure = function () {
+      var all = root.querySelectorAll('.w'); units = []; lines = [];
+      for (var i = 0; i < all.length; i++) all[i].style.transform = '';
+      var els = mob ? root.querySelectorAll('.zz .w') : all;
+      var rr = root.getBoundingClientRect(), mid = rr.width / 2;
+      var groups = {}, fits = [];
+      for (var k = 0; k < els.length; k++) { var r = els[k].getBoundingClientRect(); if (!r.width) continue; var gEl = els[k].closest('[data-split-group]'); var o = { el: els[k], l: r.left - rr.left, r: r.right - rr.left, t: r.top - rr.top, b: r.bottom - rr.top, s: gEl ? +gEl.getAttribute('data-split-group') : (((r.left + r.right) / 2 - rr.left) < mid ? -1 : 1) };
+        if (els[k].closest('[data-split-fit]')) { o.fit = 1; o.blk = els[k].parentElement; fits.push(o); } else if (gEl) { var gi = Array.prototype.indexOf.call(root.querySelectorAll('[data-split-group]'), gEl), g = groups[gi]; if (!g) { g = groups[gi] = { t: o.t, b: o.b, u: [], xl: 0, xr: 0 }; lines.push(g); } g.u.push(o); if (o.t < g.t) g.t = o.t; if (o.b > g.b) g.b = o.b; } else units.push(o); }
+      var clus = function (list, fit) { list.sort(function (a, b) { return a.t - b.t; }); var cur = null;
+        for (var u = 0; u < list.length; u++) { var x = list[u];
+          if (cur && x.t < cur.t + (cur.b - cur.t) * 0.5) { cur.u.push(x); if (x.b > cur.b) cur.b = x.b; if (x.l < cur.L) cur.L = x.l; if (x.r > cur.R) cur.R = x.r; }
+          else { cur = { t: x.t, b: x.b, L: x.l, R: x.r, u: [x], xl: 0, xr: 0, fc: 0, fit: fit }; lines.push(cur); } } };
+      clus(units, 0); clus(fits, 1);
+      var ar = av.getBoundingClientRect(), aLm = ar.left - rr.left + ar.width * 0.14 - 28, bk = [], bv = [];
+      for (var z = 0; z < lines.length; z++) { var lz = lines[z]; if (!lz.fit) continue; var kz = Math.min(1, Math.max(120, aLm) / (lz.R - lz.L)), bi = bk.indexOf(lz.u[0].blk); if (bi < 0) { bk.push(lz.u[0].blk); bv.push(kz); } else if (kz < bv[bi]) bv[bi] = kz; }
+      for (var z2 = 0; z2 < lines.length; z2++) { var l2 = lines[z2]; if (l2.fit) l2.k = bv[bk.indexOf(l2.u[0].blk)]; }
+    };
+    var layout = function () {
+      var vh = window.innerHeight;
+      mob = mq('(max-width: 719px)');
+      on = vh <= 1300 && !mq('(prefers-reduced-motion: reduce)');
+      stick.style.opacity = '';
+      stick.style.position = 'relative'; stick.style.top = ''; if (sp) sp.style.height = '0px'; if (he) he.style.height = '56px';
+      if (on) {
+        var ah = av.getBoundingClientRect().height, top = Math.max(88, Math.round((vh - ah) / 2 - 110));
+        var st = stick.getBoundingClientRect().top + window.scrollY;
+        if (mob) top = Math.round(st + 12);
+        if (sp) sp.style.height = Math.max(0, top - st) + 'px';
+        if (he) { var ht = he.getBoundingClientRect().top + window.scrollY; he.style.height = (mob ? 48 : Math.max(64, Math.round(vh * 0.8 - ht))) + 'px'; }
+        stick.style.position = 'sticky'; stick.style.top = top + 'px';
+      }
+      measure(); if (!on) clear(); kick();
+    };
+    var frame = function () {
+      raf = 0; if (!alive || !on) return;
+      var rr = root.getBoundingClientRect(), a = av.getBoundingClientRect();
+      var aL = a.left - rr.left + a.width * 0.14, aR = a.right - rr.left - a.width * 0.14, aT = a.top - rr.top + a.height * 0.03, aB = a.bottom - rr.top - a.height * 0.02;
+      var G = mob ? 14 : 28, M = mob ? 36 : 56, moving = false;
+      for (var i = 0; i < lines.length; i++) { var ln = lines[i];
+        var ov = Math.min(ln.b, aB + 10) - Math.max(ln.t, aT - M), rq = Math.max(4, Math.min(28, ln.b - ln.t)), f = ov <= 0 ? 0 : Math.min(1, ov / rq), tl = 0, tr = 0;
+        if (ln.fit) { var ft = ov <= 0 ? 0 : Math.min(1, ov / rq); ft = ft * ft * (3 - 2 * ft);
+          var nf = ln.fc + (ft - ln.fc) * 0.16; if (Math.abs(ft - nf) < 0.002) nf = ft;
+          if (nf !== ln.fc) { moving = true; ln.fc = nf;
+            var wdt = ln.R - ln.L, avail = Math.max(120, aL - G), kT = 1, L0T = Math.min(ln.L, aL - G - wdt * kT);
+            var kk = 1 + (kT - 1) * nf, L0 = ln.L + (L0T - ln.L) * nf;
+            for (var q = 0; q < ln.u.length; q++) { var w = ln.u[q], dx = L0 + (w.l - ln.L) * kk - w.l;
+              w.el.style.transform = nf ? 'translate3d(' + dx.toFixed(1) + 'px,0,0)' : ''; } }
+          continue; }
+        if (f > 0) { f = f * f * (3 - 2 * f);
+          for (var j = 0; j < ln.u.length; j++) { var u = ln.u[j]; if (u.s < 0) tl = Math.max(tl, u.r - (aL - G)); else tr = Math.max(tr, (aR + G) - u.l); }
+          tl = -tl * f; tr = tr * f; }
+        var nl = ln.xl + (tl - ln.xl) * 0.2, nr = ln.xr + (tr - ln.xr) * 0.2;
+        if (Math.abs(tl - nl) < 0.15) nl = tl; if (Math.abs(tr - nr) < 0.15) nr = tr;
+        if (nl !== ln.xl || nr !== ln.xr) { moving = true; ln.xl = nl; ln.xr = nr;
+          for (var m = 0; m < ln.u.length; m++) { var v = ln.u[m], x = v.s < 0 ? nl : nr; v.el.style.transform = x ? 'translate3d(' + x.toFixed(1) + 'px,0,0)' : ''; } }
+      }
+      if (moving) raf = requestAnimationFrame(frame);
+    };
+    var kick = function () { if (!raf && on) raf = requestAnimationFrame(frame); };
+    var onScroll = function () { kick(); };
+    var tick = function () { kick(); };
+    layout(); setTimeout(layout, 400); setTimeout(layout, 1400);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { if (alive) layout(); });
+    window.addEventListener('scroll', onScroll, { passive: true }); document.addEventListener('scroll', onScroll, { passive: true, capture: true });
+    window.addEventListener('resize', layout);
+    var iv = setInterval(tick, 250);
+    self._spStop = function () { alive = false; clearInterval(iv); if (raf) cancelAnimationFrame(raf); window.removeEventListener('scroll', onScroll); document.removeEventListener('scroll', onScroll, { capture: true }); window.removeEventListener('resize', layout); };
+  };
+  initSplit();
+  var initProg = function () {
+    var nav = document.querySelector('[data-wprog]'), work = document.getElementById('work'); if (!nav || !work) return;
+    var its = nav.querySelectorAll('.wp-it'), fill = nav.querySelector('.wp-fill'), praf = 0, last = -2, lastOn = null;
+    var rm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var upd = function () {
+      praf = 0;
+      var vh = window.innerHeight, cards = work.querySelectorAll('.card'); if (!cards.length) return;
+      var wr = work.getBoundingClientRect(), on = vh <= 1300 && wr.top < vh * 0.55 && wr.bottom > vh * 0.45;
+      if (on !== lastOn) { nav.classList.toggle('on', on); lastOn = on; }
+      var mid = vh * 0.5, act = 0, tops = [];
+      for (var i = 0; i < cards.length; i++) { tops.push(cards[i].getBoundingClientRect().top); if (tops[i] < mid) act = i; }
+      var p = 0;
+      if (tops[0] < mid) { p = act >= cards.length - 1 ? 1 : (act + Math.min(1, (mid - tops[act]) / Math.max(1, tops[act + 1] - tops[act]))) / (cards.length - 1); }
+      var fr = 0; if (tops[0] < mid && act < cards.length - 1) fr = Math.max(0, Math.min(1, (mid - tops[act]) / Math.max(1, tops[act + 1] - tops[act])));
+      var b0 = its[act].offsetTop + its[act].offsetHeight, b1 = act < its.length - 1 ? its[act + 1].offsetTop + its[act + 1].offsetHeight : b0;
+      fill.style.height = Math.round(b0 + (b1 - b0) * fr - 4) + 'px';
+      if (act !== last) { for (var j = 0; j < its.length; j++) its[j].classList.toggle('act', j === act); last = act; }
+    };
+    var kick = function () { if (!praf) praf = requestAnimationFrame(upd); };
+    var onClick = function (e) {
+      var it = e.target.closest ? e.target.closest('.wp-it') : null; if (!it) return; e.preventDefault();
+      var c = work.querySelectorAll('.card')[+it.getAttribute('data-i')]; if (!c) return;
+      var se = document.scrollingElement || document.documentElement;
+      se.scrollTo({ top: c.getBoundingClientRect().top + se.scrollTop - 96, behavior: rm ? 'auto' : 'smooth' });
+    };
+    window.addEventListener('scroll', kick, { passive: true }); window.addEventListener('resize', kick); nav.addEventListener('click', onClick);
+    var piv = setInterval(kick, 400); upd();
+    self._progStop = function () { clearInterval(piv); if (praf) cancelAnimationFrame(praf); window.removeEventListener('scroll', kick); window.removeEventListener('resize', kick); nav.removeEventListener('click', onClick); };
+  };
+  initProg();
+  var initCs = function () {
+    var secs = document.querySelectorAll('section[data-cap]'); if (!secs.length || document.querySelector('[data-wprog]')) return;
+    var caps = [], idxOf = {}, first = [];
+    for (var i = 0; i < secs.length; i++) { var c = secs[i].getAttribute('data-cap'); if (!(c in idxOf)) { idxOf[c] = caps.length; caps.push(c); first.push(secs[i]); } }
+    var nav = document.createElement('nav'); nav.className = 'wprog cs'; nav.setAttribute('aria-label', 'Case study sections');
+    var esc = function (t) { var d = document.createElement('div'); d.textContent = t; return d.innerHTML; };
+    var h = '<span class="wp-h" style="--k:0">Contents</span><div class="wp-list"><div class="wp-tr" aria-hidden="true"><div class="wp-fill"></div></div>';
+    for (var j = 0; j < caps.length; j++) { var t = esc(caps[j]); h += '<a class="wp-it" href="#" data-i="' + j + '" style="--k:' + (j + 1) + '"><span class="wp-t"><span>' + t + '</span><span aria-hidden="true">' + t + '</span></span></a>'; }
+    nav.innerHTML = h + '</div>'; var host = secs[0].closest('main'); (host && host.parentNode ? host.parentNode : document.body).insertBefore(nav, host);
+    var its = nav.querySelectorAll('.wp-it'), fill = nav.querySelector('.wp-fill'), raf = 0, last = -2, lastOn = null;
+    var ready = true;
+    var rm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var upd = function () {
+      raf = 0; var vh = window.innerHeight, mid = vh * 0.5;
+      var t0 = secs[0].getBoundingClientRect().top, b1 = secs[secs.length - 1].getBoundingClientRect().bottom;
+      var on = ready && vh <= 1300 && b1 > vh * 0.4;
+      if (on !== lastOn) { nav.classList.toggle('on', on); lastOn = on; }
+      var cur = 0;
+      for (var i = 0; i < secs.length; i++) { if (secs[i].getBoundingClientRect().top < mid) cur = i; }
+      var act = idxOf[secs[cur].getAttribute('data-cap')];
+      if (act !== last) { for (var j = 0; j < its.length; j++) its[j].classList.toggle('act', j === act); fill.style.height = Math.round(its[act].offsetTop + its[act].offsetHeight - 4) + 'px'; last = act; }
+    };
+    var kick = function () { if (!raf) raf = requestAnimationFrame(upd); };
+    var onClick = function (e) {
+      var it = e.target.closest ? e.target.closest('.wp-it') : null; if (!it) return; e.preventDefault();
+      var sec = first[+it.getAttribute('data-i')]; if (!sec) return;
+      var se = document.scrollingElement || document.documentElement;
+      se.scrollTo({ top: sec.getBoundingClientRect().top + se.scrollTop - 96, behavior: rm ? 'auto' : 'smooth' });
+    };
+    window.addEventListener('scroll', kick, { passive: true }); window.addEventListener('resize', kick); nav.addEventListener('click', onClick);
+    var iv = setInterval(kick, 400); upd();
+    self._csStop = function () { clearInterval(iv); if (raf) cancelAnimationFrame(raf); window.removeEventListener('scroll', kick); window.removeEventListener('resize', kick); if (nav.parentNode) nav.parentNode.removeChild(nav); };
+  };
+  initCs();
+  var hint = function () {
+    document.querySelectorAll('.strip,.cstrip,.pstrip').forEach(function (r) {
+      var sc = r.scrollWidth > r.clientWidth + 2; r.classList.toggle('noscr', !sc);
+      var n = r.nextElementSibling, h = n && n.querySelector ? n.querySelector('.shint') : null; if (h) h.style.display = sc ? '' : 'none';
+    });
+  };
+  hint(); window.addEventListener('resize', hint); setTimeout(hint, 600);
+  var fit = function () {
+    var h = document.querySelector('[data-hero]'); if (!h) return;
+    var vh = window.innerHeight;
+    if (vh > 1300) { h.style.minHeight = ''; return; }
+    h.style.minHeight = Math.max(560, vh - h.getBoundingClientRect().top - window.scrollY) + 'px';
+  };
+  this._fit = fit; fit(); setTimeout(fit, 300);
+  var onCue = function (e) {
+    var cue = e.target && e.target.closest ? e.target.closest('.scrollcue') : null; if (!cue) return;
+    var card = document.querySelector('#work h2') || document.getElementById('work'); if (!card) return;
+    e.preventDefault();
+    var se = document.scrollingElement || document.documentElement;
+    var from = se.scrollTop, to = Math.max(0, card.getBoundingClientRect().top + from - 104);
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) { se.scrollTop = to; return; }
+    var t0 = 0, dur = Math.min(1400, 600 + Math.abs(to - from) * 0.35);
+    var ease = function (t) { return t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2; };
+    var step = function (now) { if (!t0) t0 = now; var p = Math.min(1, (now - t0) / dur); se.scrollTop = from + (to - from) * ease(p); if (p < 1) self._cueRaf = requestAnimationFrame(step); };
+    cancelAnimationFrame(self._cueRaf); self._cueRaf = requestAnimationFrame(step);
+  };
+  document.addEventListener('click', onCue); this._onCue = onCue;
+  var goContact = function (smooth) {
+    var c = document.getElementById('contact'); if (!c) return false;
+    var se = document.scrollingElement || document.documentElement;
+    var rm2 = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    se.scrollTo({ top: Math.max(0, c.getBoundingClientRect().top + se.scrollTop - 96), behavior: smooth && !rm2 ? 'smooth' : 'auto' });
+    return true;
+  };
+  var rmC = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var mkLtk = function (cls) {
+    var o = document.createElement('div'); o.className = 'ltk' + (cls ? ' ' + cls : ''); o.setAttribute('aria-hidden', 'true');
+    var big = document.querySelector('a.big'); if (big) o.style.fontFamily = getComputedStyle(big).fontFamily;
+    o.innerHTML = '<span class="ltk-t">Let’s <em>talk</em></span><span class="ltk-b"><i></i></span>';
+    var m = document.querySelector('main'); (m && m.parentNode ? m.parentNode : document.body).appendChild(o);
+    self._ltk = o; return o;
+  };
+  var ltkOut = function (o) {
+    o.classList.remove('nt'); void o.offsetWidth; o.classList.add('out');
+    setTimeout(function () { if (o.parentNode) o.parentNode.removeChild(o); }, 900);
+  };
+  var onContact = function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href$="#contact"]') : null; if (!a) return;
+    if (a.getAttribute('data-ltk')) { a.removeAttribute('data-ltk'); return; }
+    var here = !!document.getElementById('contact');
+    if (a.closest('header, nav, [data-nav]')) {
+      if (here) { e.preventDefault(); goContact(true); } else { try { sessionStorage.setItem('goContact', '1'); } catch (er) {} }
+      return;
+    }
+    if (rmC) { if (here) { e.preventDefault(); goContact(false); } else { try { sessionStorage.setItem('goContact', '1'); } catch (er) {} } return; }
+    e.preventDefault(); e.stopPropagation();
+    if (self._ltk) return;
+    var o = mkLtk(''); void o.offsetWidth; o.classList.add('in');
+    self._ltkT = setTimeout(function () {
+      if (here) { goContact(false); setTimeout(function () { goContact(false); self._ltk = null; ltkOut(o); }, 120); }
+      else { try { sessionStorage.setItem('goContact', '1'); } catch (er) {} a.setAttribute('data-ltk', '1'); a.click(); }
+    }, 1250);
+  };
+  document.addEventListener('click', onContact, true); this._onContact = onContact;
+  var onTop = function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href="#top"]') : null; if (!a) return;
+    e.preventDefault();
+    var se = document.scrollingElement || document.documentElement, from = se.scrollTop;
+    if (rmC || from < 2) { se.scrollTop = 0; return; }
+    var t0 = 0, dur = Math.min(1600, 700 + from * 0.18);
+    var ease = function (t) { return t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2; };
+    var step = function (now) { if (!t0) t0 = now; var p = Math.min(1, (now - t0) / dur); se.scrollTop = from * (1 - ease(p)); if (p < 1) self._topRaf = requestAnimationFrame(step); };
+    cancelAnimationFrame(self._topRaf); self._topRaf = requestAnimationFrame(step);
+  };
+  document.addEventListener('click', onTop); this._onTop = onTop;
+  var want = false; try { want = sessionStorage.getItem('goContact') === '1'; sessionStorage.removeItem('goContact'); } catch (er) {}
+  if (want || location.hash === '#contact') {
+    var oa = (want && !rmC) ? mkLtk('in done nt') : null;
+    try { if ('scrollRestoration' in history) history.scrollRestoration = 'manual'; } catch (er) {}
+    var onLoadC = function () { goContact(false); window.removeEventListener('load', onLoadC); }; window.addEventListener('load', onLoadC);
+    setTimeout(function () { goContact(false); }, 60);
+    setTimeout(function () { goContact(false); if (oa) { self._ltk = null; ltkOut(oa); } }, 450);
+  }
+
+  window.addEventListener('resize', fit);
+}
+componentWillUnmount() { if (this._onTop) document.removeEventListener('click', this._onTop); cancelAnimationFrame(this._topRaf); clearTimeout(this._ltkT); if (this._ltk && this._ltk.parentNode) this._ltk.parentNode.removeChild(this._ltk); if (this._onContact) document.removeEventListener('click', this._onContact, true); if (this._csStop) this._csStop(); if (this._progStop) this._progStop(); if (this._spStop) this._spStop(); if (this._bgStop) this._bgStop(); clearTimeout(this._avT); if (this._avStop) this._avStop(); if (this._fit) window.removeEventListener('resize', this._fit); if (this._onCue) document.removeEventListener('click', this._onCue); cancelAnimationFrame(this._cueRaf); }
+initAvatar(root) {
+  if (!root) return function () {};
+  var head = root.querySelector('[data-av-head]');
+  var irises = root.querySelectorAll('[data-iris]');
+  var smileEl = root.querySelector('[data-av-smile]');
+  var blinkEl = root.querySelector('[data-av-blink]');
+  var mq = function (q) { return window.matchMedia ? window.matchMedia(q).matches : false; };
+  var reduce = mq('(prefers-reduced-motion: reduce)');
+  var touch = mq('(hover: none)') || mq('(pointer: coarse)');
+  var HOME = { x: 0.22, y: 0.04 };            // resting glance: a little side-eye
+  var target = { x: HOME.x, y: HOME.y };
+  var eye = { x: HOME.x, y: HOME.y }, hd = { x: 0, y: 0 };
+  var alive = true, visible = true, raf = 0, last = 0, t0 = 0;
+  var blinkOn = false, blinkEnd = 0, nextBlink = 0, blinkCount = 0;
+  var smiling = false, unsmileT = 0, tapT = 0;
+  if (reduce) { if (smileEl) smileEl.style.transition = 'none'; }
+  // expressions: independent of head movement (they live inside the head layer, same box)
+  function setSmile(on) { smiling = on; if (smileEl) smileEl.style.opacity = on ? '1' : '0'; }
+  function smileIn() { clearTimeout(unsmileT); setSmile(true); }
+  function smileOut() { clearTimeout(unsmileT); unsmileT = setTimeout(function () { setSmile(false); }, 140); }
+  function onTap() { clearTimeout(tapT); smileIn(); tapT = setTimeout(function () { setSmile(false); }, 2600); }
+  function setBlink(on) { blinkOn = on; if (blinkEl) blinkEl.style.opacity = on ? '1' : '0'; }
+  function apply() {
+    var ex = eye.x * 28, ey = eye.y * 7;
+    for (var i = 0; i < irises.length; i++) irises[i].setAttribute('transform', 'translate(' + ex.toFixed(2) + ' ' + ey.toFixed(2) + ')');
+    if (head) head.style.transform = 'translate3d(' + (hd.x * 10).toFixed(2) + 'px,' + (hd.y * 6).toFixed(2) + 'px,0) rotateY(' + (hd.x * 13).toFixed(2) + 'deg) rotateX(' + (-hd.y * 9).toFixed(2) + 'deg) rotateZ(' + (hd.x * 2).toFixed(2) + 'deg)';
+  }
+  apply();
+  function cleanup() {
+    clearTimeout(unsmileT); clearTimeout(tapT);
+    root.removeEventListener('click', onTap);
+    root.removeEventListener('pointerenter', smileIn); root.removeEventListener('pointerleave', smileOut);
+  }
+  if (reduce) return cleanup;
+  function clamp(v) { return v < -1 ? -1 : v > 1 ? 1 : v; }
+  function onMove(e) {
+    var r = root.getBoundingClientRect();
+    var cx = r.left + r.width / 2, cy = r.top + r.height * 0.5;
+    var sx = Math.max(cx, window.innerWidth - cx), sy = Math.max(cy, window.innerHeight - cy);
+    target.x = clamp((e.clientX - cx) / sx * 1.25);
+    target.y = clamp((e.clientY - cy) / sy * 1.25);
+  }
+  function home() { target.x = HOME.x; target.y = HOME.y; }
+  function onOut(e) { if (!e.relatedTarget && !e.toElement) home(); }
+  var pressing = false, holdUntil = 0;
+  function tDown(e) { pressing = true; onMove(e); }
+  function tMove(e) { if (pressing) onMove(e); }
+  function tTouch(e) { var t = e.touches && e.touches[0]; if (t) { pressing = true; onMove(t); } }
+  function tUp() { if (pressing) { pressing = false; holdUntil = performance.now() + 1600; } }
+  if (touch) {
+    window.addEventListener('pointerdown', tDown, { passive: true });
+    window.addEventListener('pointermove', tMove, { passive: true });
+    window.addEventListener('touchstart', tTouch, { passive: true });
+    window.addEventListener('touchmove', tTouch, { passive: true });
+    window.addEventListener('pointerup', tUp, { passive: true }); window.addEventListener('pointercancel', tUp, { passive: true });
+    window.addEventListener('touchend', tUp, { passive: true }); window.addEventListener('touchcancel', tUp, { passive: true });
+  }
+  if (!touch) {
+    window.addEventListener('mousemove', onMove, { passive: true });
+    document.addEventListener('mouseout', onOut);
+    document.documentElement.addEventListener('mouseleave', home);
+    window.addEventListener('blur', home);
+  }
+  var io = null;
+  if (window.IntersectionObserver) {
+    io = new IntersectionObserver(function (es) { visible = es[0].isIntersecting; if (visible && !raf) { last = 0; raf = requestAnimationFrame(frame); } });
+    io.observe(root);
+  }
+  function scheduleBlink(now) { nextBlink = now + 3000 + Math.random() * 4000; }   // every ~3–7 s
+  function frame(now) {
+    raf = 0;
+    if (!alive || !visible) { setBlink(false); return; }
+    if (!last) { last = now; if (!t0) t0 = now; if (!nextBlink) scheduleBlink(now); }
+    var dt = Math.min(64, now - last); last = now;
+    if (touch && !pressing && now > holdUntil) {   // idle: slow wander; a tap or press takes over the gaze
+      var s = (now - t0) / 1000;
+      target.x = 0.32 * Math.sin(s * 0.45) + 0.18 * Math.sin(s * 0.17 + 1.3);
+      target.y = 0.12 * Math.sin(s * 0.33 + 0.6);
+    }
+    var ke = 1 - Math.pow(1 - 0.16, dt / 16.7);   // eyes: quicker
+    var kh = 1 - Math.pow(1 - 0.055, dt / 16.7);  // head: slower, follows behind
+    eye.x += (target.x - eye.x) * ke; eye.y += (target.y - eye.y) * ke;
+    var hx = target.x * 0.85, hy = target.y * 0.85;
+    hd.x += (hx - hd.x) * kh; hd.y += (hy - hd.y) * kh;
+    // blink: closed-eyes layer for 150–200 ms, on its own clock
+    if (!blinkOn && now >= nextBlink) { setBlink(true); blinkEnd = now + 150 + Math.random() * 50; }
+    else if (blinkOn && now >= blinkEnd) {
+      setBlink(false);
+      if (blinkCount === 0 && Math.random() < 0.12) { blinkCount = 1; nextBlink = now + 110; }   // rare double blink
+      else { blinkCount = 0; scheduleBlink(now); }
+    }
+    apply();
+    raf = requestAnimationFrame(frame);
+  }
+  raf = requestAnimationFrame(frame);
+  return function () {
+    alive = false; if (raf) cancelAnimationFrame(raf);
+    cleanup();
+    window.removeEventListener('mousemove', onMove);
+    document.removeEventListener('mouseout', onOut);
+    document.documentElement.removeEventListener('mouseleave', home);
+    window.removeEventListener('blur', home);
+    window.removeEventListener('pointerdown', tDown); window.removeEventListener('pointermove', tMove);
+    window.removeEventListener('touchstart', tTouch); window.removeEventListener('touchmove', tTouch);
+    window.removeEventListener('pointerup', tUp); window.removeEventListener('pointercancel', tUp);
+    window.removeEventListener('touchend', tUp); window.removeEventListener('touchcancel', tUp);
+    if (io) io.disconnect();
+  };
+}
+renderVals() {
+const st = this.state || {};
+const sent = !!st.sent;
+const px = st.px || 0, py = st.py || 0, rx = st.rx || 0, ry = st.ry || 0;
+return {
+  noThree: !!st.threeFail,
+  sent: sent, notSent: !sent,
+  submit: (e) => { e.preventDefault(); this.setState({ sent: true }); },
+  pupilT: 'translate(' + px + 'px, ' + py + 'px)',
+  headT: 'translate(' + (st.hx || 0) + 'px, ' + (st.hy || 0) + 'px) rotate(' + (st.rz || 0) + 'deg) rotateX(' + rx + 'deg) rotateY(' + ry + 'deg)',
+  shadowT: 'translateX(' + (st.hx || 0) + 'px) scaleX(' + (1 - Math.abs(st.rz || 0) / 40) + ')',
+  eyeVars: '--ex: ' + (st.ex || 0) + 'px; --ey: ' + (st.ey || 0) + 'px',
+  track: (e) => {
+    const el = e.currentTarget.querySelector('[data-cat-head]');
+    if (!el) return;
+    const r = el.getBoundingClientRect();
+    const dx = e.clientX - (r.left + r.width / 2), dy = e.clientY - (r.top + r.height * 0.55);
+    if (this._cat) this._cat.t = { x: Math.max(-1, Math.min(1, dx / 700)), y: Math.max(-1, Math.min(1, -dy / 450)) };
+    const d = Math.hypot(dx, dy) || 1, k = Math.min(d / 18, 14);
+    const c = (v, m) => Math.max(-m, Math.min(m, v));
+    this.setState({ px: Math.round(dx / d * k), py: Math.round(c(dy / d * k, 9)), ry: c(dx / 60, 12).toFixed(1), rx: c(-dy / 80, 8).toFixed(1), ex: c(dx / 18, 20).toFixed(1), ey: c(dy / 40, 4).toFixed(1), hx: c(dx / 40, 12).toFixed(1), hy: c(dy / 60, 6).toFixed(1), rz: c(dx / 110, 5).toFixed(1) });
+  }
+};
+}
+}
+
+(function () { var c = new Component(); var go = function () { if (c.componentDidMount) c.componentDidMount(); };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go(); })();
+
+</script>
+</body>
+</html>
